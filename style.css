@@ -1,0 +1,446 @@
+
+/* =================================
+   GENERAL SETTINGS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fffaff;
+    color: #333;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* =================================
+   HEADER SECTION
+================================= */
+
+.header {
+    background: linear-gradient(135deg, #211b50, #6554a4);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.logo span {
+    color: #ffc9e8;
+}
+
+.header h1 {
+    font-size: 45px;
+    margin-bottom: 12px;
+}
+
+.header p {
+    font-size: 17px;
+    letter-spacing: 2px;
+}
+
+/* =================================
+   NAVIGATION SECTION
+================================= */
+
+.navbar {
+    background-color: #211b50;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+    padding: 18px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #ffc9e8;
+    transform: translateY(-3px);
+}
+
+/* =================================
+   HOME SECTION
+================================= */
+
+.home-section {
+    min-height: 550px;
+
+    background-image:
+        linear-gradient(
+            rgba(25, 20, 65, 0.45),
+            rgba(25, 20, 65, 0.45)
+        ),
+        url("https://images.unsplash.com/photo-1535016120720-40c646be5580?w=1600");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 40px 20px;
+    color: white;
+}
+
+.home-content {
+    max-width: 750px;
+}
+
+.home-content h2 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    font-size: 19px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.explore-btn {
+    display: inline-block;
+    background-color: #ffc9e8;
+    color: #211b50;
+    text-decoration: none;
+    padding: 14px 35px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.explore-btn:hover {
+    background-color: white;
+    transform: scale(1.08);
+}
+
+/* =================================
+   ABOUT SECTION
+================================= */
+
+.about-section {
+    padding: 80px 10%;
+    background-color: white;
+}
+
+.about-section h2 {
+    text-align: center;
+    font-size: 35px;
+    color: #51418c;
+    margin-bottom: 45px;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.about-content img {
+    width: 45%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h3 {
+    font-size: 26px;
+    color: #a34e9b;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    font-size: 16px;
+    line-height: 1.9;
+    text-align: justify;
+    margin-bottom: 18px;
+    color: #555;
+}
+
+/* =================================
+   GALLERY SECTION
+================================= */
+
+.gallery-section {
+    padding: 80px 8%;
+    background-color: #f5efff;
+}
+
+.gallery-section h2 {
+    text-align: center;
+    font-size: 35px;
+    color: #51418c;
+    margin-bottom: 30px;
+}
+
+.gallery-subtitle {
+    text-align: center;
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.gallery-item {
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.10);
+    transition: 0.4s ease;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s ease;
+}
+
+.gallery-item h3 {
+    padding: 20px 10px;
+    font-size: 18px;
+    color: #51418c;
+}
+
+.gallery-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.18);
+}
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+/* =================================
+   CONTACT SECTION
+================================= */
+
+.contact-section {
+    padding: 80px 20px;
+    background-color: white;
+    text-align: center;
+}
+
+.contact-section h2 {
+    font-size: 35px;
+    color: #51418c;
+    margin-bottom: 20px;
+}
+
+.contact-section p {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.contact-section form {
+    max-width: 550px;
+    margin: auto;
+}
+
+.contact-section input,
+.contact-section textarea {
+    width: 100%;
+    padding: 16px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    transition: 0.3s;
+}
+
+.contact-section input:focus,
+.contact-section textarea:focus {
+    outline: none;
+    border-color: #6554a4;
+    box-shadow: 0 0 5px rgba(101,84,164,0.3);
+}
+
+.contact-section textarea {
+    resize: vertical;
+}
+
+/* CONTACT BUTTONS */
+
+.form-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.form-buttons button {
+    padding: 14px 40px;
+    border: none;
+    border-radius: 8px;
+    background-color: #51418c;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-buttons button:hover {
+    background-color: #a34e9b;
+    transform: translateY(-3px);
+}
+
+.form-buttons .reset-btn {
+    background-color: #777;
+}
+
+.form-buttons .reset-btn:hover {
+    background-color: #555;
+}
+
+/* =================================
+   FOOTER SECTION
+================================= */
+
+.footer {
+    background-color: #211b50;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    line-height: 2;
+}
+
+.footer h3 {
+    color: #ffc9e8;
+    font-size: 23px;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+}
+
+.footer p {
+    font-size: 14px;
+}
+
+/* =================================
+   RESPONSIVE DESIGN - TABLETS
+================================= */
+
+@media screen and (max-width: 768px) {
+
+    .header h1 {
+        font-size: 35px;
+    }
+
+    .navbar {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .about-content {
+        flex-direction: column;
+    }
+
+    .about-content img {
+        width: 100%;
+        height: 300px;
+    }
+
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .home-content h2 {
+        font-size: 38px;
+    }
+}
+
+/* =================================
+   RESPONSIVE DESIGN - MOBILE
+================================= */
+
+@media screen and (max-width: 480px) {
+
+    .header h1 {
+        font-size: 28px;
+    }
+
+    .header p {
+        font-size: 13px;
+    }
+
+    .navbar {
+        gap: 15px;
+        padding: 15px 8px;
+    }
+
+    .navbar a {
+        font-size: 13px;
+    }
+
+    .home-section {
+        min-height: 420px;
+    }
+
+    .home-content h2 {
+        font-size: 30px;
+    }
+
+    .home-content p {
+        font-size: 15px;
+    }
+
+    .about-section,
+    .gallery-section {
+        padding: 50px 6%;
+    }
+
+    .about-section h2,
+    .gallery-section h2,
+    .contact-section h2 {
+        font-size: 27px;
+    }
+
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item img {
+        height: 230px;
+    }
+
+    .form-buttons {
+        flex-wrap: wrap;
+    }
+}
